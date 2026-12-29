@@ -1,856 +1,129 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183b2d"><title>Course Flyover | Fields Ferry Golf Club</title><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
-   :root {
-  --green:#183b2d;
-  --deep:#10291f;
-  --cream:#f5f2e9;
-  --paper:#fbfaf6;
-  --gold:#b69a62;
-  --ink:#252b25;
-  --muted:#73786f;
-  --serif:'EB Garamond',Garamond,'Times New Roman',serif;
-  --sans:'Plus Jakarta Sans',Arial,Helvetica,sans-serif;
-  --hero-photo:url("20220926_162055.jpg")
-}
-
-* {
-  box-sizing:border-box
-}
-html {
-  scroll-behavior:smooth
-}
-body {
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
-  font-family:var(--sans);
-  -webkit-font-smoothing:antialiased
-}
-a {
-  color:inherit;
-  text-decoration:none
-}
-
-/* Heritage-style primary navigation */
-.site-nav {
-  position:absolute;
-  z-index:10;
-  top:0;
-  left:0;
-  right:0;
-  min-height:58px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:clamp(18px,2.7vw,42px);
-  padding:0 24px;
-  background:transparent;
-  color:#55584f;
-  border:0;
-  white-space:nowrap;
-  overflow-x:auto;
-  scrollbar-width:none;
-}
-.site-nav::-webkit-scrollbar { display:none; }
-.site-nav a {
-  flex:0 0 auto;
-  font-family:var(--serif);
-  font-size:clamp(12px,1.05vw,17px);
-  font-weight:600;
-  letter-spacing:.015em;
-  text-transform:uppercase;
-  transition:color .2s ease;
-}
-.site-nav a:hover, .site-nav a[aria-current="page"] { color:#397b65; }
-.site-nav .nav-search {
-  font-family:var(--sans);
-  font-size:23px;
-  font-weight:400;
-  line-height:1;
-}
-@media(max-width:760px) {
-  .site-nav { justify-content:flex-start; gap:12px; padding:6px 12px; min-height:46px; }
-  .site-nav a { font-size:12px; }
-  .site-nav .nav-search { font-size:27px; }
-  .hero { min-height:100vh; min-height:100svh; }
-}
-
-header {
-  position:absolute;
-  z-index:5;
-  top:0;
-  left:0;
-  right:0;
-  height:124px;
-  background:transparent;
-  display:flex;
-  align-items:flex-start;
-  justify-content:flex-start;
-  padding:16px 4%;
-  border:0
-}
-.brand {
-  display:block;
-  width:104px;
-  height:104px;
-  line-height:0
-}
-.brand img {
-  display:block;
-  width:100%;
-  height:100%;
-  object-fit:contain
-}
-
- .hero {
-  position:relative;
-  isolation:isolate;
-  min-height:100vh;
-  min-height:100svh;
-  display:flex;
-  align-items:center;
-  color:white;
-  padding:clamp(100px,11vw,138px) 7% clamp(64px,9vw,118px);
-  background-image:linear-gradient(90deg,rgba(10,29,21,.68) 0%,rgba(10,29,21,.43) 48%,rgba(10,29,21,.16) 100%),linear-gradient(0deg,rgba(10,29,21,.25),rgba(10,29,21,.08)),var(--hero-photo);
-  background-size:cover;
-  background-position:center 54%
-}
-.hero-inner {
-  position:relative;
-  z-index:1;
-  width:100%;
-  max-width:1240px;
-  margin:auto;
-  display:grid;
-  grid-template-columns:minmax(0, 610px) minmax(220px, 1fr);
-  align-items:center;
-  gap:clamp(36px, 7vw, 110px)
-}
-.hero-inner>div:first-child {
-  max-width:610px
-}
-.hero-crest-wrap {
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  min-width:0
-}
-.hero-crest {
-  display:block;
-  width:clamp(190px, 22vw, 310px);
-  height:auto;
-  object-fit:contain;
-  filter:drop-shadow(0 3px 18px rgba(0,0,0,.18))
-}
-.eyebrow,.kicker {
-  color:var(--gold);
-  font-size:9px;
-  font-weight:bold;
-  letter-spacing:.24em;
-  text-transform:uppercase
-}
-.eyebrow {
-  display:flex;
-  gap:12px;
-  align-items:center
-}
-.eyebrow:before {
-  content:'';
-  width:28px;
-  height:1px;
-  background:var(--gold)
-}
-h1 {
-  font:400 clamp(50px,6.2vw,82px)/.98 var(--serif);
-  letter-spacing:-.045em;
-  margin:23px 0 18px;
-  max-width:520px
-}
-h1 em {
-  font-weight:400;
-  color:#d6c39b
-}
-.tagline {
-  font:italic clamp(17px,2vw,22px) var(--serif);
-  color:#e3dac8;
-  margin:0 0 22px
-}
-.hero-copy {
-  font-size:13px;
-  line-height:1.9;
-  color:rgba(255,255,255,.75);
-  max-width:430px;
-  margin:0
-}
-.hero-actions {
-  display:flex;
-  gap:22px;
-  align-items:center;
-  flex-wrap:wrap;
-  margin-top:27px
-}
-.button {
-  display:inline-block;
-  background:#172b46;
-  color:#fff;
-  padding:32px 52px;
-  font-size:24px;
-  font-weight:bold;
-  letter-spacing:.15em;
-  text-transform:uppercase;
-  border:0;
-  border-bottom:3px solid #9b4b3e;
-  box-shadow:0 5px 16px rgba(8,20,34,.18);
-  transition:background .2s ease, transform .2s ease, box-shadow .2s ease
-}
-.button:hover {
-  background:#223b5b;
-  transform:translateY(-2px);
-  box-shadow:0 8px 20px rgba(8,20,34,.24)
-}
-.score-link {
-  display:inline-block;
-  font-size:24px;
-  font-weight:700;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  border-bottom:3px solid #9eaa9f;
-  padding:12px 0 16px
-}
-.video-frame {
-  position:relative;
-  aspect-ratio:16/9;
-  background:#0b2018;
-  overflow:hidden
-}
-.video-frame iframe {
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  border:0
-}
-.video-caption {
-  display:flex;
-  justify-content:space-between;
-  gap:12px;
-  padding-top:10px;
-  color:rgba(255,255,255,.48);
-  font-size:8px;
-  letter-spacing:.14em;
-  text-transform:uppercase
-}
-.video-caption a {
-  color:#d6c39b
-}
-
-.location-strip {
-  display:none;
-  padding:17px 5%;
-  background:var(--cream);
-  text-align:center;
-  color:var(--muted);
-  font-size:9px;
-  letter-spacing:.15em;
-  text-transform:uppercase
-}
-.location-strip span {
-  color:var(--green);
-  margin:0 10px
-}
-
-.scorecard-section {
-  padding:55px 5% 60px;
-  background:var(--paper);
-  scroll-margin-top:0
-}
-.scorecard-inner {
-  max-width:1240px;
-  margin:auto
-}
-.scorecard-heading {
-  display:flex;
-  align-items:end;
-  justify-content:space-between;
-  gap:20px;
-  margin-bottom:20px
-}
-.scorecard-heading h2 {
-  font:400 clamp(38px,4.2vw,52px)/1 var(--serif);
-  color:var(--green);
-  margin:8px 0 0
-}
-.scorecard-heading p {
-  font-size:11px;
-  line-height:1.6;
-  color:var(--muted);
-  max-width:360px
-}
-.scorecard-shell {
-  overflow-x:auto;
-  border:1px solid #dcded5;
-  background:white
-}
-.scorecard-table {
-  width:100%;
-  min-width:620px;
-  border-collapse:collapse;
-  font-variant-numeric:tabular-nums
-}
-.scorecard-table th,.scorecard-table td {
-  padding:10px 12px;
-  border-bottom:1px solid #e9e7df;
-  text-align:center;
-  font-size:11px;
-  white-space:nowrap
-}
-.scorecard-table thead th {
-  background:var(--green);
-  color:white;
-  font-size:9px;
-  letter-spacing:.1em;
-  text-transform:uppercase
-}
-.scorecard-table tbody th {
-  color:var(--green)
-}
-.scorecard-table tbody tr:nth-child(even) {
-  background:#f7f5ef
-}
-.scorecard-table .par-row {
-  background:#eee9dc;
-  color:var(--green);
-  font-weight:bold
-}
-.scorecard-table .total-row {
-  background:var(--cream);
-  color:var(--green);
-  font-weight:bold
-}
-.scorecard-note {
-  padding:12px 15px;
-  background:var(--cream);
-  color:var(--muted);
-  font-size:10px;
-  line-height:1.5
-}
-
-footer {
-  background:var(--deep);
-  color:white;
-  padding:36px 5% 24px;
-  text-align:center
-}
-.footer-title {
-  font:500 28px var(--serif);
-  margin-bottom:18px
-}
-.footer-links {
-  display:flex;
-  justify-content:center;
-  gap:clamp(16px,3vw,34px);
-  flex-wrap:wrap
-}
-.footer-links a {
-  font-size:9px;
-  letter-spacing:.15em;
-  text-transform:uppercase;
-  color:#e0d8c7;
-  border-bottom:1px solid rgba(224,216,199,.35);
-  padding-bottom:5px
-}
-.footer-links a:hover {
-  color:var(--gold)
-}
-.footer-contact {
-  margin:23px 0 0;
-  color:rgba(255,255,255,.58);
-  font-size:10px;
-  line-height:1.9
-}
-.footer-contact a {
-  color:#e0d8c7
-}
-.disclaimer {
-  padding:12px 5%;
-  background:#0b2018;
-  color:rgba(255,255,255,.35);
-  text-align:center;
-  font-size:8px;
-  letter-spacing:.08em
-}
-
-@media(max-width:760px) {
-  header {
-  height:88px;
-  padding:10px 5%
-}
-.brand {
-  width:76px;
-  height:76px
-}
-.hero {
-  min-height:100vh;
-  min-height:100svh;
-  padding:104px 7% 52px;
-  background-position:57% center
-}
-.hero-inner {
-  display:grid;
-  grid-template-columns:1fr;
-  gap:24px
-}
-.hero-crest-wrap {
-  justify-content:flex-start
-}
-.hero-crest {
-  width:112px
-}
-h1 {
-  font-size:clamp(48px,13vw,68px);
-  margin:18px 0 13px
-}
-.hero-copy {
-  font-size:12px
-}
-.scorecard-section {
-  padding:38px 5%
-}
-.scorecard-heading {
-  display:block
-}
-.scorecard-heading p {
-  margin-bottom:0
-}
-.footer-links {
-  gap:17px
-}
-.location-strip {
-  font-size:8px;
-  line-height:1.8
-}
-
-}
-
-@media(prefers-reduced-motion:reduce) {
-  html {
-  scroll-behavior:auto
-}
-
-}
-
-
-/* Hero identity */
-.hero h1  {
-  
-  max-width: 13ch;
-  
-  margin: 0 0 0.12em;
-  
-  color: #fff;
-  
-  font-family: var(--serif);
-  
-  font-size: clamp(2.8rem, 5.5vw, 5.2rem);
-  
-  font-weight: 500;
-  
-  line-height: 0.98;
-  
-  text-wrap: balance;
-  
-
-}
-
-.hero-tagline  {
-  
-  margin: 0 0 1.4rem;
-  
-  color: #d1b77d;
-  
-  font-family: var(--serif);
-  
-  font-size: clamp(1.45rem, 2.4vw, 2.15rem);
-  
-  line-height: 1.15;
-  
-
-}
-
-@media (max-width: 640px)  {
-  
-  .hero h1  {
-   max-width: 11ch;
-   
-}
-
-
-}
-  
-/* Tee colors on the scorecard */
-.scorecard-matrix .tee-blue th { color: #24549a; font-weight: 700; }
-.scorecard-matrix .tee-white th { color: #737b80; font-weight: 700; }
-.scorecard-matrix .tee-yellow th { color: #a77c08; font-weight: 700; }
-.scorecard-matrix .tee-green th { color: #39764b; font-weight: 700; }
-.scorecard-matrix .tee-red th { color: #a64e65; font-weight: 700; }
-
-
-/* Borderless, smoked-acrylic navigation tabs; the club identity stays unboxed. */
-/* Transparent navigation rail; acrylic is applied only to each label. */
-.site-nav {
-  background:transparent;
-  border:0;
-  box-shadow:none;
-  -webkit-backdrop-filter:none;
-  backdrop-filter:none;
-}
-.site-nav a {
-  position:relative;
-  padding:9px 14px;
-  border:0;
-  border-radius:3px;
-  color:#f8f5ec;
-  background:rgba(245,242,233,.16);
-  -webkit-backdrop-filter:blur(16px) saturate(150%);
-  backdrop-filter:blur(16px) saturate(150%);
-  box-shadow:0 4px 16px rgba(0,0,0,.10), inset 0 1px 0 rgba(255,255,255,.18);
-}
-.site-nav a:hover,
-.site-nav a[aria-current="page"] {
-  color:#fff;
-  background:rgba(245,242,233,.25);
-}
-.site-nav .nav-search {
-  color:#f8f5ec;
-  background:transparent;
-  box-shadow:none;
-  -webkit-backdrop-filter:none;
-  backdrop-filter:none;
-}
-.hero-copy-column { max-width:610px; }
-.hero-heading-panel {
-  display:contents;
-  padding:0;
-  margin:0;
-  background:transparent;
-  border:0;
-  box-shadow:none;
-  -webkit-backdrop-filter:none;
-  backdrop-filter:none;
-}
-.hero-heading-panel h1 { margin:0 0 .12em; }
-.hero-heading-panel .hero-tagline { margin:0 0 1.4rem; }
-.hero-crest { width:clamp(178px,20vw,285px); }
-@media(max-width:760px) {
-  .site-nav a { padding:8px 10px; }
-  .hero-heading-panel { display:contents; }
-  .hero-crest { width:108px; }
-}
-
-
-
-/* Gentle entrance motion for the hero identity */
-@keyframes hero-rise-in {
-  from { opacity:0; transform:translate3d(-18px, 12px, 0); }
-  to { opacity:1; transform:translate3d(0, 0, 0); }
-}
-@keyframes crest-drift-in {
-  from { opacity:0; transform:translate3d(20px, 8px, 0); }
-  to { opacity:1; transform:translate3d(0, 0, 0); }
-}
-.hero-copy-column { animation:hero-rise-in 1700ms cubic-bezier(.2,.7,.2,1) both; }
-.hero-crest-wrap { animation:crest-drift-in 1900ms cubic-bezier(.2,.7,.2,1) 240ms both; }
-@media(prefers-reduced-motion:reduce) {
-  .hero-copy-column, .hero-crest-wrap { animation:none; }
-}
-
-
-
-/* Final navigation tuning: lighter acrylic, larger search, slower hero entrance. */
-.site-nav a:not(.nav-search) {
-  background: rgba(245,242,233,.09) !important;
-  -webkit-backdrop-filter: blur(8px) saturate(125%) !important;
-  backdrop-filter: blur(8px) saturate(125%) !important;
-  box-shadow: 0 2px 8px rgba(0,0,0,.045), inset 0 1px 0 rgba(255,255,255,.10) !important;
-}
-.site-nav a:not(.nav-search):hover,
-.site-nav a:not(.nav-search)[aria-current="page"] {
-  background: rgba(245,242,233,.15) !important;
-}
-.site-nav .nav-search {
-  font-size: 36px !important;
-  line-height: 1 !important;
-  padding: 3px 10px !important;
-  color: #f8f5ec !important;
-}
-@media(max-width:760px) {
-  .site-nav .nav-search { font-size: 32px !important; }
-}
-
-
-
-/* Primary calls to action: prominent, with sizing reduced 25% from the prior version. */
-.hero-actions .button {
-  display: inline-flex !important; align-items: center !important; justify-content: center !important;
-  min-height: 48px !important; padding: 15px 22.5px !important;
-  font-size: 13px !important; line-height: 1.2 !important; letter-spacing: .10em !important;
-  border-bottom-width: 3px !important;
-}
-.hero-actions .score-link {
-  display: inline-flex !important; align-items: center !important;
-  min-height: 48px !important; padding: 13.5px 6px !important;
-  font-size: 12px !important; line-height: 1.2 !important; letter-spacing: .09em !important;
-  border-bottom-width: 2px !important;
-}
-@media (max-width: 760px) {
-  .hero-actions .button { min-height: 42px !important; padding: 13px 16.5px !important; font-size: 11px !important; }
-  .hero-actions .score-link { min-height: 42px !important; padding: 12px 3px !important; font-size: 10px !important; }
-}
-
-
-.preview-hero{min-height:62vh;display:flex;align-items:end;padding:145px 7% 58px;color:#fff;background-image:linear-gradient(90deg,rgba(10,29,21,.72),rgba(10,29,21,.18)),url("20220926_162055.jpg");background-size:cover;background-position:center 54%}
-.preview-hero-inner{max-width:1240px;width:100%;margin:0 auto}.preview-hero h1{max-width:none;margin:14px 0;font-size:clamp(48px,6vw,78px)}.preview-hero p{max-width:610px;color:rgba(255,255,255,.82);font-size:14px;line-height:1.8}
-.preview-main{max-width:1240px;margin:0 auto;padding:55px 5% 75px}.preview-intro{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px}.preview-intro h2{font:400 clamp(38px,4.2vw,52px)/1 var(--serif);color:var(--green);margin:8px 0}.preview-intro p{max-width:440px;color:var(--muted);font-size:12px;line-height:1.7}
-.tee-picker{margin:0 0 42px;display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}.tee-picker button{border:1px solid #d8d9d0;background:#fff;padding:10px 16px;font:600 10px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);cursor:pointer}.tee-picker button[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
-
-@media(max-width:760px){.preview-hero{min-height:55vh;padding:110px 7% 42px}.preview-main{padding:38px 5% 55px}.preview-intro{display:block}.site-nav{justify-content:flex-start}}
-
-/* Hole explorer POC */
-.hole-explorer{margin:48px 0 56px;background:#f8f7f2;border:1px solid #dedbd1;box-shadow:0 12px 35px rgba(25,45,34,.07)}
-.explorer-head{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:24px 26px 18px;border-bottom:1px solid #e5e1d6}
-.explorer-head h3{font:500 34px/1.05 var(--serif);color:var(--green);margin:5px 0 0}.explorer-head p{margin:0;color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
-.explorer-grid{display:grid;grid-template-columns:1.04fr .96fr;min-height:440px}
-.gps-panel{padding:20px;background:#e8ece5;border-right:1px solid #dedbd1;display:flex;flex-direction:column}
-.gps-top{display:flex;justify-content:space-between;align-items:center;color:#355341;font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:12px}
-.gps-map{width:100%;height:350px;display:block;background:#e2e8dc;border:1px solid #cbd4c5}
-.map-legend{display:flex;gap:15px;flex-wrap:wrap;padding-top:12px;color:#536657;font-size:10px}.legend-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
-.hole-detail{padding:20px 22px;display:flex;flex-direction:column;gap:14px;background:#fff}
-.flyover{position:relative;min-height:220px;background:linear-gradient(180deg,rgba(13,28,22,.12),rgba(13,28,22,.65)),url('20220926_162055.jpg') center 54%/cover;display:flex;align-items:center;justify-content:center;color:white;overflow:hidden}
-.flyover:after{content:'FLYOVER FOOTAGE PLACEHOLDER';position:absolute;bottom:12px;left:14px;font-size:9px;letter-spacing:.14em;color:#fff;font-weight:700}
-.play-mark{width:54px;height:54px;border:1px solid rgba(255,255,255,.85);border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.13);backdrop-filter:blur(5px);font-size:18px;padding-left:3px}
-.hole-meta{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e8e6df;padding-bottom:12px}.hole-meta h4{font:500 30px var(--serif);color:var(--green);margin:0}.meta-par{font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
-.hole-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.hole-stat{background:#f7f6f1;padding:12px}.hole-stat span{display:block;color:var(--muted);font-size:9px;letter-spacing:.12em;text-transform:uppercase}.hole-stat strong{display:block;color:var(--green);font:500 25px var(--serif);margin-top:3px}
-.hole-copy{font-size:12px;line-height:1.7;color:#60665f;margin:0}.data-note{font-size:9px;line-height:1.5;color:#8b7661;border-top:1px solid #eee9df;padding-top:10px}
-@media(max-width:760px){.explorer-grid{grid-template-columns:1fr}.gps-panel{border-right:0;border-bottom:1px solid #dedbd1}.gps-map{height:300px}.explorer-head{align-items:start;flex-direction:column}.explorer-head h3{font-size:29px}.hole-detail{padding:16px}}
-
-
-/* Compact crest home link on secondary pages */
-.site-nav .nav-home-mark{position:absolute;left:24px;top:50%;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;width:126px;height:126px;padding:0;border:0;border-radius:0;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;z-index:2}
-.site-nav .nav-home-mark img{display:block;width:100%;height:100%;object-fit:contain}
-.site-nav.has-home-mark{padding-left:82px}
-@media(max-width:760px){.site-nav .nav-home-mark{left:10px;width:84px;height:84px}.site-nav.has-home-mark{padding-left:100px}}
-
-
-/* Home crest: fit within the navigation row, with no acrylic treatment. */
-.site-nav a.nav-home-mark{
-  left:24px !important;
-  top:50% !important;
-  transform:translateY(-50%) !important;
-  width:52px !important;
-  height:52px !important;
-  min-height:0 !important;
-  padding:0 !important;
-  margin:0 !important;
-  display:flex !important;
-  align-items:center !important;
-  justify-content:center !important;
-  background:transparent !important;
-  border:0 !important;
-  border-radius:0 !important;
-  box-shadow:none !important;
-  -webkit-backdrop-filter:none !important;
-  backdrop-filter:none !important;
-}
-.site-nav a.nav-home-mark:hover,
-.site-nav a.nav-home-mark:focus{
-  background:transparent !important;
-  box-shadow:none !important;
-}
-.site-nav a.nav-home-mark img{
-  width:100% !important;
-  height:100% !important;
-  object-fit:contain !important;
-}
-.site-nav.has-home-mark{padding-left:92px !important}
-@media(max-width:760px){
-  .site-nav a.nav-home-mark{left:10px !important;width:42px !important;height:42px !important}
-  .site-nav.has-home-mark{padding-left:62px !important}
-}
-
-
-/* Full-focus hole explorer */
-.site-nav .nav-home-mark{display:none!important}
-.preview-main-full{width:100%;max-width:none;margin:0;padding:28px 34px 50px}
-.explorer-head{max-width:1500px;margin:0 auto 18px}
-.explorer-grid{max-width:1500px;margin:0 auto;grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr);min-height:calc(100vh - 155px);gap:0}
-.gps-panel{padding:18px 22px;min-height:calc(100vh - 155px);background:#e8e8df}
-.gps-photo{display:block;width:100%;height:calc(100vh - 245px);min-height:500px;max-height:900px;object-fit:contain;object-position:center;background:#222;border:0}
-.map-legend{display:none}
-.hole-detail{min-height:calc(100vh - 155px);padding:24px 28px}
-.flyover{min-height:300px}
-@media(max-width:850px){.preview-main-full{padding:18px 12px 32px}.explorer-grid{grid-template-columns:1fr;min-height:0}.gps-panel{min-height:0}.gps-photo{height:560px;min-height:0}.hole-detail{min-height:0}}
-
-
-/* Secondary-page navigation: retain crest, make links clear and unboxed. */
-.site-nav.has-home-mark{background:transparent!important}
-.site-nav.has-home-mark>a:not(.nav-home-mark){
-  background:transparent!important;
-  border:0!important;
-  box-shadow:none!important;
-  -webkit-backdrop-filter:none!important;
-  backdrop-filter:none!important;
-  color:#171b18!important;
-  text-shadow:none!important;
-}
-.site-nav.has-home-mark>a:not(.nav-home-mark):hover,
-.site-nav.has-home-mark>a:not(.nav-home-mark)[aria-current="page"]{
-  background:transparent!important;
-  color:#171b18!important;
-  border:0!important;
-  box-shadow:none!important;
-  text-decoration:underline;
-  text-decoration-color:#9b4b3e;
-  text-underline-offset:7px;
-}
-.site-nav.has-home-mark .nav-home-mark{
-  display:flex!important;
-  left:24px!important;top:50%!important;transform:translateY(-50%)!important;
-  width:54px!important;height:54px!important;padding:0!important;margin:0!important;
-  background:transparent!important;border:0!important;border-radius:0!important;
-  box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
-}
-.site-nav.has-home-mark .nav-home-mark img{width:100%!important;height:100%!important;object-fit:contain!important}
-.site-nav.has-home-mark{padding-left:96px!important}
-@media(max-width:760px){
- .site-nav.has-home-mark .nav-home-mark{left:10px!important;width:42px!important;height:42px!important}
- .site-nav.has-home-mark{padding-left:62px!important}
-}
-
-
-.explorer-head{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.explorer-head-controls{display:flex;align-items:center;gap:14px}
-.explorer-head-controls .head-label{font:700 9px var(--sans);letter-spacing:.16em;color:#8a805c}
-.explorer-head .tee-picker{display:flex;gap:6px;margin:0;padding:0;border:0;background:transparent}
-.explorer-head .tee-picker button{min-width:62px;padding:10px 14px;border:1px solid #d5d4ca;background:transparent;color:#20251f;font:700 10px var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
-.explorer-head .tee-picker button[aria-pressed="true"]{background:#173b30;border-color:#173b30;color:#fff}
-@media(max-width:760px){.explorer-head-controls{width:100%;justify-content:space-between}.explorer-head .tee-picker{flex-wrap:wrap}.explorer-head .tee-picker button{min-width:48px;padding:9px 10px}}
-
-
-/* Embedded sample flyover */
-.video-flyover{position:relative;overflow:hidden;background:#17251d}
-.video-flyover .hole-flyover-video{display:block;width:100%;height:100%;min-height:300px;max-height:520px;object-fit:cover}
-@media(max-width:760px){.video-flyover .hole-flyover-video{min-height:220px}}
-
-
-/* Drone-first course preview layout */
-body { background:#fbfaf6; }
-.preview-main-full { padding:24px clamp(16px,3.2vw,54px) 52px; }
-.hole-explorer { margin:24px auto 46px; max-width:1640px; background:transparent; border:0; box-shadow:none; }
-.explorer-head { max-width:none; margin:0 0 18px; padding:18px 4px 16px; border-bottom:1px solid #e7e2d8; }
-.explorer-head h3 { font-size:clamp(30px,3vw,42px); }
-.tee-picker button { background:transparent; border-color:#d8d2c6; }
-.tee-picker button[aria-pressed="true"] { background:#183b2d; border-color:#183b2d; }
-.redesigned-explorer { display:block; max-width:none; min-height:0; margin:0; }
-.redesigned-detail { display:block; min-height:0; padding:0; background:transparent; }
-.video-flyover { width:100%; min-height:0; height:clamp(360px,54vw,720px); background:#101712; }
-.video-flyover .hole-flyover-video { width:100%; height:100%; min-height:0; max-height:none; object-fit:cover; }
-.flyover-overlay { position:absolute; left:clamp(20px,3vw,48px); bottom:clamp(20px,3vw,42px); display:flex; flex-direction:column; gap:5px; color:white; text-shadow:0 2px 14px rgba(0,0,0,.55); pointer-events:none; }
-.flyover-overlay span { font:600 9px var(--sans); letter-spacing:.22em; }
-.flyover-overlay strong { font:500 clamp(38px,5vw,68px)/.95 var(--serif); }
-.flyover-overlay small { font:500 11px var(--sans); letter-spacing:.12em; text-transform:uppercase; }
-.below-flyover { display:grid; grid-template-columns:minmax(250px,.78fr) minmax(300px,1.22fr); gap:clamp(28px,5vw,76px); align-items:center; padding:34px clamp(8px,2vw,28px) 8px; }
-.hole-summary { max-width:560px; }
-.hole-meta { padding-bottom:14px; }
-.hole-stats { margin-top:18px; gap:20px; }
-.hole-stat { padding:8px 0; background:transparent; border-top:1px solid #e7e2d8; }
-.hole-stat strong { font-size:28px; }
-.hole-copy { margin-top:14px; max-width:470px; font-size:13px; }
-.data-note { margin-top:18px; color:#8a8377; }
-.redesigned-map { padding:0; min-height:0; background:transparent; border:0; display:flex; flex-direction:column; align-items:center; }
-.redesigned-map .gps-top { width:100%; color:#59665b; margin:0 0 10px; padding-bottom:10px; border-bottom:1px solid #e7e2d8; }
-.redesigned-map .gps-photo { width:100%; height:clamp(260px,30vw,420px); min-height:0; max-height:420px; object-fit:contain; object-position:center; background:transparent; border:0; }
-@media(max-width:850px) {
- .preview-main-full { padding:16px 14px 36px; }
- .video-flyover { height:clamp(250px,58vw,430px); }
- .below-flyover { grid-template-columns:1fr; gap:26px; padding:24px 4px 0; }
- .redesigned-map .gps-photo { height:360px; }
-}
-
-
-/* Course Flyover: video-led, single-source hole information */
-.explorer-head { display:flex; flex-direction:row; align-items:center; justify-content:space-between; gap:24px; }
-.explorer-head h3 { margin:5px 0 0; }
-.redesigned-explorer, .redesigned-detail { display:block; background:transparent; border:0; box-shadow:none; }
-.below-flyover { display:none !important; }
-.video-flyover { height:clamp(440px,54vw,680px); }
-.flyover-overlay { gap:7px; }
-.flyover-overlay small { font-size:12px; letter-spacing:.11em; }
-@media(max-width:760px) {
-  .explorer-head { align-items:flex-start; flex-direction:column; }
-  .video-flyover { height:clamp(240px,52vw,390px); }
-}
-
-
-/* Compact hole information beneath the drone footage */
-.flyover-info { display:block; padding:14px 4px 8px; }
-.flyover-description { max-width:900px; }
-.flyover-description .hole-copy { margin:0; max-width:none; font-size:13px; line-height:1.65; }
-.flyover-description .data-note { margin-top:10px; padding-top:9px; }
-@media(max-width:760px) {
- .flyover-info { grid-template-columns:1fr; gap:18px; padding-top:17px; }
- .flyover-facts { gap:12px; }
- .flyover-facts strong { font-size:20px; }
-}
-
-
-/* Final Course Flyover composition */
-.video-flyover { position:relative; height:clamp(440px,54vw,680px); overflow:hidden; }
-.video-flyover .hole-flyover-video { display:block; width:100%; height:100%; object-fit:cover; }
-.video-flyover::after { content:""; position:absolute; inset:45% 0 0; background:linear-gradient(transparent,rgba(0,0,0,.58)); pointer-events:none; }
-.flyover-overlay { position:absolute; z-index:2; left:clamp(18px,2.5vw,38px); bottom:clamp(16px,2.2vw,30px); display:flex; flex-direction:column; align-items:flex-start; gap:3px; color:#fff; text-shadow:0 2px 12px rgba(0,0,0,.65); pointer-events:none; }
-.flyover-overlay strong { font:500 clamp(32px,4vw,52px)/1 var(--serif); }
-.flyover-overlay span { font:600 12px/1.5 var(--sans); letter-spacing:.12em; text-transform:uppercase; }
-.flyover-description { width:100%; max-width:none; padding:0; }
-.flyover-description .hole-copy { margin:0; max-width:850px; }
-.flyover-description .data-note { margin-top:8px; }
-.explorer-head { padding-left:0; padding-right:0; }
-.hole-explorer { margin-top:18px; }
-@media(max-width:760px) {
- .video-flyover { height:clamp(330px,68vw,500px); }
- .flyover-overlay { left:18px; bottom:16px; }
-}
-
-</style></head><body><nav class="site-nav has-home-mark" aria-label="Main navigation">
-  <a class="nav-home-mark" href="index.html" aria-label="Return to Fields Ferry home"><img src="fields-ferry-logo-black.png" alt="Fields Ferry Golf Club"/></a>
-  <a href="course-preview.html" aria-current="page">Course Flyover</a>
-  <a href="https://fieldsferrygolf.com/rates/">Rates</a>
-  <a href="https://fieldsferrygolf.com/membership/">Membership</a>
-  <a href="https://fieldsferrygolf.com/course-news/">Course News</a>
-  <a href="https://fieldsferrygolf.com/contact-us/">Contact Us</a>
-  <a href="https://fieldsferrygolf.com/calendar-events/">Calendar</a>
-  <a class="nav-search" href="https://fieldsferrygolf.com/" aria-label="Search the official website" target="_blank" rel="noopener">⌕</a>
-</nav><main><section class="preview-main preview-main-full"><section class="hole-explorer" aria-label="Course Flyover">
-<div class="explorer-head"><div><h3>Course Flyover</h3></div><div class="tee-picker" aria-label="Select tee"><span>Select tee</span><button type="button" data-tee="Blue" aria-pressed="true">Blue</button><button type="button" data-tee="White" aria-pressed="false">White</button><button type="button" data-tee="Yellow" aria-pressed="false">Yellow</button><button type="button" data-tee="Green" aria-pressed="false">Green</button><button type="button" data-tee="Red" aria-pressed="false">Red</button></div></div>
-<div class="explorer-grid redesigned-explorer">
-<div class="hole-detail redesigned-detail">
-  <div class="flyover video-flyover">
-    <video class="hole-flyover-video" autoplay muted loop playsinline preload="metadata" aria-label="Fields Ferry Hole 1 drone flyover">
-      <source src="holeflyoversample.mp4" type="video/mp4">
-      Your browser does not support embedded video.
-    </video>
-    <div class="flyover-overlay">
-      <strong id="flyover-hole">Hole 1</strong>
-      <span id="flyover-par">Par 4</span>
-      <span id="flyover-tee-yardage">Blue • 418 yards</span>
-    </div>
-  </div>
-  <div class="flyover-info">
-    <div class="flyover-description">
-      <p class="hole-copy">This generous opening hole gives plenty of room to miss on both sides, but the green's slope will quickly make you understand why the fairway is easy to hit.</p>
-      <div class="data-note">Course notes and playing details will be added as they are verified.</div>
-    </div>
-  </div>
-</div></div></section>
-</section></main><footer><div class="footer-title">Fields Ferry Golf Club</div><div class="footer-links"><a href="index.html">The Club</a><a href="index.html#scorecard">Full Scorecard</a><a href="https://player.eagleclubsystems.online/" target="_blank" rel="noopener">Book a Tee Time ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=581+Fields+Ferry+Dr+NE+Calhoun+GA+30701" target="_blank" rel="noopener">Directions ↗</a><a href="https://fieldsferrygolf.com/" target="_blank" rel="noopener">Official Website ↗</a></div><div class="footer-contact">581 Fields Ferry Dr NE, Calhoun, GA 30701<br><a href="tel:+17066259001">(706) 625-9001</a> · <a href="mailto:proshop@fieldsferrygolf.com">proshop@fieldsferrygolf.com</a></div></footer><div class="disclaimer">Unofficial redesign concept · Not affiliated with or a replacement for the official Fields Ferry Golf Club website.</div><script>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#183b2d">
+<title>Course Flyover | Fields Ferry Golf Club</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#183b2d;--cream:#f5f2e9;--paper:#fbfaf6;--gold:#b69a62;--ink:#252b25;--muted:#73786f;--serif:'EB Garamond',Garamond,serif;--sans:'Plus Jakarta Sans',Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+.site-nav{height:58px;min-height:58px;position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:clamp(14px,2.7vw,42px);padding:0 24px 0 92px;border-bottom:1px solid #e8e3d8;background:var(--paper);white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav>a:not(.nav-home-mark){flex:0 0 auto;color:#171b18;text-decoration:none;font:600 clamp(12px,1.05vw,17px) var(--serif);text-transform:uppercase}
+.site-nav>a[aria-current=page]{text-decoration:underline;text-decoration-color:#9b4b3e;text-underline-offset:7px}
+.site-nav .nav-home-mark{position:absolute;left:24px;top:50%;transform:translateY(-50%);width:52px;height:52px;display:flex;align-items:center}
+.nav-home-mark img{width:100%;height:100%;object-fit:contain}
+.nav-search{font:32px/1 var(--sans)!important}
+main{height:calc(100svh - 58px);min-height:0}
+.flyover-main-full{height:100%;padding:8px clamp(16px,2.5vw,38px) 14px}
+.hole-explorer{height:100%;max-width:1640px;margin:auto;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px}
+.explorer-head{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:5px 4px 12px;border-bottom:1px solid #e7e2d8}
+.kicker{color:var(--gold);font-size:9px;font-weight:700;letter-spacing:.2em}
+.explorer-head h3{margin:4px 0 0;color:var(--green);font:500 clamp(27px,2.5vw,36px)/1 var(--serif)}
+.tee-picker{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.tee-picker span{margin-right:5px;color:var(--muted);font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.tee-picker button{min-width:58px;padding:8px 12px;border:1px solid #d8d4c9;background:transparent;color:var(--ink);font:600 10px var(--sans);text-transform:uppercase;cursor:pointer}
+.tee-picker button[aria-pressed=true]{border-color:var(--green);background:var(--green);color:#fff}
+.preview-overview{min-height:0;height:100%;display:grid;grid-template-columns:minmax(0,2.5fr) minmax(180px,1fr);gap:14px;align-items:stretch}
+.preview-video{position:relative;min-width:0;min-height:0;height:100%;overflow:hidden;background:#101712}
+.preview-video video{display:block;width:100%;height:100%;object-fit:cover}
+.flyover-overlay{position:absolute;left:clamp(16px,2vw,30px);bottom:clamp(14px,2vw,26px);display:flex;flex-direction:column;gap:4px;color:#fff;text-shadow:0 2px 14px #0009;pointer-events:none}
+.flyover-overlay span{font-size:8px;font-weight:700;letter-spacing:.2em}
+.flyover-overlay strong{font:500 clamp(34px,4vw,58px)/.95 var(--serif)}
+.flyover-overlay small{font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.hole-overview{min-width:0;min-height:0;height:100%;padding:10px;background:var(--cream);display:flex;align-items:stretch;justify-content:center;overflow:hidden}
+.redesigned-map{width:100%;height:100%;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.gps-photo{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center;background:transparent}
+.map-unavailable{display:grid;place-items:center;width:100%;height:100%;color:var(--muted);font:italic 18px var(--serif)}
+.map-unavailable[hidden]{display:none}
+.scorecard-wrap{min-width:0;padding:8px 10px 13px;border:1px solid #e4dfd3;background:#fff}
+.scorecard-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:5px}
+.scorecard-heading h4{margin:0;color:var(--green);font:500 20px var(--serif)}
+.scorecard-heading span{color:var(--muted);font-size:8px;letter-spacing:.08em;text-transform:uppercase}
+.course-scorecard{width:100%;border-collapse:collapse;table-layout:fixed;font-size:clamp(7px,.72vw,10px);font-variant-numeric:tabular-nums}
+.course-scorecard th,.course-scorecard td{padding:3px 2px;text-align:center;border-bottom:1px solid #eeeae2;white-space:nowrap}
+.course-scorecard thead th{background:#f8f6f0;color:var(--muted);font-weight:600}
+.course-scorecard th:first-child{width:52px;text-align:left;padding-left:7px}
+.course-scorecard tbody th{text-align:left;padding-left:7px;color:var(--green);font-weight:700}
+.course-scorecard .total-col{background:#f7f4ec;font-weight:700}
+.course-scorecard [data-hole]{cursor:pointer;transition:background .15s,color .15s}
+.course-scorecard [data-hole]:hover{background:#e9eee8;color:var(--green)}
+.course-scorecard [data-hole][aria-current=true]{background:var(--green);color:#fff}
+.course-scorecard .tee-blue th{color:#3d5d85}.course-scorecard .tee-white th{color:#666}.course-scorecard .tee-yellow th{color:#a77c08}.course-scorecard .tee-green th{color:#39764b}.course-scorecard .tee-red th{color:#a64e65}
+@media(max-width:850px){
+ html,body{height:auto;min-height:100%;overflow:auto}
+ .site-nav{justify-content:flex-start;gap:14px;padding-left:62px}
+ .site-nav .nav-home-mark{left:10px;width:42px;height:42px}
+ main{height:auto;min-height:0}
+ .flyover-main-full{height:auto;padding:12px 14px 30px}
+ .hole-explorer{height:auto;display:block}
+ .explorer-head{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:12px}
+ .preview-overview{height:auto;grid-template-columns:1fr;gap:12px}
+ .preview-video{height:auto;aspect-ratio:16/9}
+ .hole-overview{height:clamp(280px,65vw,380px)}
+ .scorecard-wrap{margin-top:16px;overflow-x:auto}
+ .course-scorecard{min-width:850px}
+}
+@media(min-width:851px) and (max-height:760px){
+ html,body{height:auto;overflow:auto}
+ main{height:auto;min-height:calc(100svh - 58px)}
+ .hole-explorer{height:auto;grid-template-rows:auto minmax(300px, min(52vw,560px)) auto}
+}
+@media(prefers-reduced-motion:reduce){.course-scorecard [data-hole]{transition:none}}
+</style>
+</head>
+<body>
+<nav class="site-nav" aria-label="Main navigation">
+<a class="nav-home-mark" href="index.html" aria-label="Return to Fields Ferry home"><img src="fields-ferry-logo-black.png" alt="Fields Ferry Golf Club"></a>
+<a href="course-flyover.html" aria-current="page">Course Flyover</a>
+<a href="https://fieldsferrygolf.com/rates/">Rates</a>
+<a href="https://fieldsferrygolf.com/membership/">Membership</a>
+<a href="https://fieldsferrygolf.com/course-news/">Course News</a>
+<a href="https://fieldsferrygolf.com/contact-us/">Contact Us</a>
+<a href="https://fieldsferrygolf.com/calendar-events/">Calendar</a>
+<a class="nav-search" href="https://fieldsferrygolf.com/" aria-label="Search the official website" target="_blank" rel="noopener">⌕</a>
+</nav>
+<main>
+<section class="flyover-main-full">
+<section class="hole-explorer" aria-label="Course Flyover and Scorecard">
+<header class="explorer-head">
+<div><div class="kicker">FIELDS FERRY GOLF CLUB</div><h3>Course Flyover</h3></div>
+<div class="tee-picker" aria-label="Select tee">
+<span>Select tee</span>
+<button type="button" data-tee="Blue" aria-pressed="true">Blue</button>
+<button type="button" data-tee="White" aria-pressed="false">White</button>
+<button type="button" data-tee="Yellow" aria-pressed="false">Yellow</button>
+<button type="button" data-tee="Green" aria-pressed="false">Green</button>
+<button type="button" data-tee="Red" aria-pressed="false">Red</button>
+</div>
+</header>
+<div class="preview-overview">
+<div class="preview-video">
+<video id="hole-video" autoplay muted playsinline loop preload="metadata" aria-label="Fields Ferry hole drone flyover">
+<source id="hole-video-source" src="holeflyoversample.mp4" type="video/mp4">
+Your browser does not support embedded video.
+</video>
+<div class="flyover-overlay"><strong id="flyover-hole">Hole 01</strong><small id="flyover-details">Par 4 · Blue tees · 418 yards</small></div>
+</div>
+<section class="hole-overview" aria-label="Selected hole aerial overview">
+<aside class="redesigned-map" id="hole-map-panel">
+<span id="gps-tee-label" hidden>Blue tees</span>
+<img id="hole-map-image" class="gps-photo" src="Fields-Ferry-hole-1.png" alt="Aerial map of Fields Ferry Hole 1">
+<div id="map-unavailable" class="map-unavailable" hidden>Aerial overview coming soon</div>
+</aside>
+</section>
+</div>
+<section class="scorecard-wrap" id="scorecard" aria-label="Selectable course scorecard">
+<div class="scorecard-heading"><h4>Course Scorecard</h4><span>Select any hole to view its flyover</span></div>
+<table class="course-scorecard" id="course-scorecard"></table>
+</section>
+</section>
+</section>
+</main>
+<script>
 const yardages = {
   Blue:[418,523,160,415,196,439,372,457,491,342,359,198,350,387,323,483,138,535],
   White:[414,479,148,398,181,412,350,430,478,321,335,170,328,367,288,464,129,500],
@@ -858,14 +131,70 @@ const yardages = {
   Green:[359,410,144,368,148,329,294,372,360,299,298,147,306,335,277,414,110,365],
   Red:[359,410,139,366,148,329,294,372,360,278,298,147,273,335,248,414,93,365]
 };
-document.querySelectorAll('.tee-picker button[data-tee]').forEach(button => {
-  button.addEventListener('click', () => {
-    const tee = button.dataset.tee;
-    document.querySelectorAll('.tee-picker button[data-tee]').forEach(b => {
-      b.setAttribute('aria-pressed', String(b === button));
-    });
-    const yardage = yardages[tee][0];
-    document.getElementById('flyover-tee-yardage').textContent = tee + ' • ' + yardage.toLocaleString() + ' yards';
+const pars=[4,5,3,4,3,4,4,4,5,4,4,3,4,4,4,5,3,5];
+const handicaps=[9,7,17,3,13,5,15,1,11,14,16,4,8,10,12,6,18,2];
+const holeDescriptions={
+  1:"Take in the opening hole from above. Explore the aerial view, then use the overhead guide to get a closer look at the layout."
+};
+const holeMaps={1:"Fields-Ferry-hole-1.png",16:"Fields-Ferry-hole-16.png"};
+const params=new URLSearchParams(window.location.search);
+let currentHole=Math.max(1,Math.min(18,Number(params.get("hole"))||1));
+let selectedTee="Blue";
+let lastVideoHole=null;
+const video=document.getElementById("hole-video");
+const videoSource=document.getElementById("hole-video-source");
+
+const scorecard=document.getElementById("course-scorecard");
+const holes=Array.from({length:18},(_,i)=>i+1);
+function buildScorecard(){
+  const head='<thead><tr><th>Tee</th>'+holes.map(h=>'<th data-hole="'+h+'" tabindex="0" role="button" aria-label="View hole '+h+'">'+h+'</th>').join('')+'<th class="total-col">OUT</th><th class="total-col">IN</th><th class="total-col">TOTAL</th></tr></thead>';
+  const row=(label,values,cls='',totals=true)=>'<tr class="'+cls+'"><th>'+label+'</th>'+values.map((v,i)=>'<td data-hole="'+(i+1)+'" tabindex="0" role="button" aria-label="View hole '+(i+1)+'">'+v.toLocaleString()+'</td>').join('')+(totals?'<td class="total-col">'+values.slice(0,9).reduce((a,b)=>a+b,0).toLocaleString()+'</td><td class="total-col">'+values.slice(9).reduce((a,b)=>a+b,0).toLocaleString()+'</td><td class="total-col">'+values.reduce((a,b)=>a+b,0).toLocaleString()+'</td>':'<td class="total-col">36</td><td class="total-col">36</td><td class="total-col">72</td>')+'</tr>';
+  scorecard.innerHTML=head+'<tbody>'+row('Par',pars,'',false)+Object.entries(yardages).map(([tee,values])=>row(tee,values,'tee-'+tee.toLowerCase())).join('')+'</tbody>';
+  scorecard.addEventListener('click',event=>{const cell=event.target.closest('[data-hole]');if(!cell)return;selectHole(Number(cell.dataset.hole));});
+  scorecard.addEventListener('keydown',event=>{if((event.key==='Enter'||event.key===' ')&&event.target.matches('[data-hole]')){event.preventDefault();selectHole(Number(event.target.dataset.hole));}});
+}
+function selectHole(hole){currentHole=hole;const url=new URL(window.location.href);url.searchParams.set('hole',currentHole);history.replaceState({},'',url);renderHole(true);}
+
+function renderHole(loadVideo=false){
+  const i=currentHole-1;
+  scorecard.querySelectorAll("[data-hole]").forEach(cell=>cell.setAttribute("aria-current",String(Number(cell.dataset.hole)===currentHole)));
+  document.getElementById("flyover-hole").textContent="Hole "+String(currentHole).padStart(2,"0");
+  document.getElementById("flyover-details").textContent="Par "+pars[i]+" · "+selectedTee+" tees · "+yardages[selectedTee][i].toLocaleString()+" yards";
+  document.getElementById("gps-tee-label").textContent=selectedTee+" tees";
+
+  const map=holeMaps[currentHole];
+  const mapImage=document.getElementById("hole-map-image");
+  const mapPanel=document.getElementById("hole-map-panel");
+  if(map){
+    mapImage.src=map;
+    mapImage.alt="Aerial map of Fields Ferry Hole "+currentHole;
+    mapPanel.hidden=false;
+  }else{
+    mapImage.hidden=true;
+    document.getElementById("map-unavailable").hidden=false;
+    mapImage.removeAttribute("src");
+  }
+  if(map){mapImage.hidden=false;document.getElementById("map-unavailable").hidden=true;}
+
+  if(loadVideo || lastVideoHole!==currentHole){
+    const videoFile=(currentHole===1||currentHole===16)?"holeflyoversample.mp4":"hole-"+String(currentHole).padStart(2,"0")+"-flyover.mp4";
+    videoSource.src=videoFile;
+    video.load();
+    video.oncanplay=()=>{video.play().catch(()=>{});};
+    video.onerror=()=>{};
+    lastVideoHole=currentHole;
+  }
+
+
+  document.querySelectorAll(".tee-picker button[data-tee]").forEach(button=>{
+    button.setAttribute("aria-pressed",String(button.dataset.tee===selectedTee));
   });
+}
+document.querySelectorAll(".tee-picker button[data-tee]").forEach(button=>{
+  button.addEventListener("click",()=>{selectedTee=button.dataset.tee;renderHole();});
 });
-</script></body></html>
+buildScorecard();
+renderHole(true);
+</script>
+</body>
+</html>
