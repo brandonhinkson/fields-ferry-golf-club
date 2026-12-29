@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#183b2d" name="theme-color"/>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta content="Fields Ferry Golf Club — a public 18-hole golf course in Calhoun, Georgia." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<title>
+   Fields Ferry Golf Club | Calhoun, Georgia
+  </title>
+<style>
+   :root {
+  --green:#183b2d;
+  --deep:#10291f;
+  --cream:#f5f2e9;
+  --paper:#fbfaf6;
+  --gold:#b69a62;
+  --ink:#252b25;
+  --muted:#73786f;
+  --serif:'EB Garamond',Garamond,'Times New Roman',serif;
+  --sans:'Plus Jakarta Sans',Arial,Helvetica,sans-serif;
+  --hero-photo:url("20220926_162055.jpg")
+}
+
+* {
+  box-sizing:border-box
+}
+html {
+  scroll-behavior:smooth
+}
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  -webkit-font-smoothing:antialiased
+}
+a {
+  color:inherit;
+  text-decoration:none
+}
+
+/* Heritage-style primary navigation */
+.site-nav {
+  position:absolute;
+  z-index:10;
+  top:0;
+  left:0;
+  right:0;
+  min-height:58px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(18px,2.7vw,42px);
+  padding:0 24px;
+  background:transparent;
+  color:#55584f;
+  border:0;
+  white-space:nowrap;
+  overflow-x:auto;
+  scrollbar-width:none;
+}
+.site-nav::-webkit-scrollbar { display:none; }
+.site-nav a {
+  flex:0 0 auto;
+  font-family:var(--serif);
+  font-size:clamp(12px,1.05vw,17px);
+  font-weight:600;
+  letter-spacing:.015em;
+  text-transform:uppercase;
+  transition:color .2s ease;
+}
+.site-nav a:hover, .site-nav a[aria-current="page"] { color:#397b65; }
+.site-nav .nav-search {
+  font-family:var(--sans);
+  font-size:23px;
+  font-weight:400;
+  line-height:1;
+}
+@media(max-width:760px) {
+  .site-nav { justify-content:flex-start; gap:12px; padding:6px 12px; min-height:46px; }
+  .site-nav a { font-size:12px; }
+  .site-nav .nav-search { font-size:27px; }
+  .hero { min-height:100vh; min-height:100svh; }
+}
+
+header {
+  position:absolute;
+  z-index:5;
+  top:0;
+  left:0;
+  right:0;
+  height:124px;
+  background:transparent;
+  display:flex;
+  align-items:flex-start;
+  justify-content:flex-start;
+  padding:16px 4%;
+  border:0
+}
+.brand {
+  display:block;
+  width:104px;
+  height:104px;
+  line-height:0
+}
+.brand img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain
+}
+
+ .hero {
+  position:relative;
+  isolation:isolate;
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  align-items:center;
+  color:white;
+  padding:clamp(100px,11vw,138px) 7% clamp(64px,9vw,118px);
+  background-image:linear-gradient(90deg,rgba(10,29,21,.68) 0%,rgba(10,29,21,.43) 48%,rgba(10,29,21,.16) 100%),linear-gradient(0deg,rgba(10,29,21,.25),rgba(10,29,21,.08)),var(--hero-photo);
+  background-size:cover;
+  background-position:center 54%
+}
+.hero-inner {
+  position:relative;
+  z-index:1;
+  width:100%;
+  max-width:1240px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:minmax(0, 610px) minmax(220px, 1fr);
+  align-items:center;
+  gap:clamp(36px, 7vw, 110px)
+}
+.hero-inner>div:first-child {
+  max-width:610px
+}
+.hero-crest-wrap {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-width:0
+}
+.hero-crest {
+  display:block;
+  width:clamp(190px, 22vw, 310px);
+  height:auto;
+  object-fit:contain;
+  filter:drop-shadow(0 3px 18px rgba(0,0,0,.18))
+}
+.eyebrow,.kicker {
+  color:var(--gold);
+  font-size:9px;
+  font-weight:bold;
+  letter-spacing:.24em;
+  text-transform:uppercase
+}
+.eyebrow {
+  display:flex;
+  gap:12px;
+  align-items:center
+}
+.eyebrow:before {
+  content:'';
+  width:28px;
+  height:1px;
+  background:var(--gold)
+}
+h1 {
+  font:400 clamp(50px,6.2vw,82px)/.98 var(--serif);
+  letter-spacing:-.045em;
+  margin:23px 0 18px;
+  max-width:520px
+}
+h1 em {
+  font-weight:400;
+  color:#d6c39b
+}
+.tagline {
+  font:italic clamp(17px,2vw,22px) var(--serif);
+  color:#e3dac8;
+  margin:0 0 22px
+}
+.hero-copy {
+  font-size:13px;
+  line-height:1.9;
+  color:rgba(255,255,255,.75);
+  max-width:430px;
+  margin:0
+}
+.hero-actions {
+  display:flex;
+  gap:22px;
+  align-items:center;
+  flex-wrap:wrap;
+  margin-top:27px
+}
+.button {
+  display:inline-block;
+  background:#172b46;
+  color:#fff;
+  padding:32px 52px;
+  font-size:24px;
+  font-weight:bold;
+  letter-spacing:.15em;
+  text-transform:uppercase;
+  border:0;
+  border-bottom:3px solid #9b4b3e;
+  box-shadow:0 5px 16px rgba(8,20,34,.18);
+  transition:background .2s ease, transform .2s ease, box-shadow .2s ease
+}
+.button:hover {
+  background:#223b5b;
+  transform:translateY(-2px);
+  box-shadow:0 8px 20px rgba(8,20,34,.24)
+}
+.score-link {
+  display:inline-block;
+  font-size:24px;
+  font-weight:700;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  border-bottom:3px solid #9eaa9f;
+  padding:12px 0 16px
+}
+.video-frame {
+  position:relative;
+  aspect-ratio:16/9;
+  background:#0b2018;
+  overflow:hidden
+}
+.video-frame iframe {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  border:0
+}
+.video-caption {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding-top:10px;
+  color:rgba(255,255,255,.48);
+  font-size:8px;
+  letter-spacing:.14em;
+  text-transform:uppercase
+}
+.video-caption a {
+  color:#d6c39b
+}
+
+.location-strip {
+  display:none;
+  padding:17px 5%;
+  background:var(--cream);
+  text-align:center;
+  color:var(--muted);
+  font-size:9px;
+  letter-spacing:.15em;
+  text-transform:uppercase
+}
+.location-strip span {
+  color:var(--green);
+  margin:0 10px
+}
+
+.scorecard-section {
+  padding:55px 5% 60px;
+  background:var(--paper);
+  scroll-margin-top:0
+}
+.scorecard-inner {
+  max-width:1240px;
+  margin:auto
+}
+.scorecard-heading {
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  gap:20px;
+  margin-bottom:20px
+}
+.scorecard-heading h2 {
+  font:400 clamp(38px,4.2vw,52px)/1 var(--serif);
+  color:var(--green);
+  margin:8px 0 0
+}
+.scorecard-heading p {
+  font-size:11px;
+  line-height:1.6;
+  color:var(--muted);
+  max-width:360px
+}
+.scorecard-shell {
+  overflow-x:auto;
+  border:1px solid #dcded5;
+  background:white
+}
+.scorecard-table {
+  width:100%;
+  min-width:620px;
+  border-collapse:collapse;
+  font-variant-numeric:tabular-nums
+}
+.scorecard-table th,.scorecard-table td {
+  padding:10px 12px;
+  border-bottom:1px solid #e9e7df;
+  text-align:center;
+  font-size:11px;
+  white-space:nowrap
+}
+.scorecard-table thead th {
+  background:var(--green);
+  color:white;
+  font-size:9px;
+  letter-spacing:.1em;
+  text-transform:uppercase
+}
+.scorecard-table tbody th {
+  color:var(--green)
+}
+.scorecard-table tbody tr:nth-child(even) {
+  background:#f7f5ef
+}
+.scorecard-table .par-row {
+  background:#eee9dc;
+  color:var(--green);
+  font-weight:bold
+}
+.scorecard-table .total-row {
+  background:var(--cream);
+  color:var(--green);
+  font-weight:bold
+}
+.scorecard-note {
+  padding:12px 15px;
+  background:var(--cream);
+  color:var(--muted);
+  font-size:10px;
+  line-height:1.5
+}
+
+footer {
+  background:var(--deep);
+  color:white;
+  padding:36px 5% 24px;
+  text-align:center
+}
+.footer-title {
+  font:500 28px var(--serif);
+  margin-bottom:18px
+}
+.footer-links {
+  display:flex;
+  justify-content:center;
+  gap:clamp(16px,3vw,34px);
+  flex-wrap:wrap
+}
+.footer-links a {
+  font-size:9px;
+  letter-spacing:.15em;
+  text-transform:uppercase;
+  color:#e0d8c7;
+  border-bottom:1px solid rgba(224,216,199,.35);
+  padding-bottom:5px
+}
+.footer-links a:hover {
+  color:var(--gold)
+}
+.footer-contact {
+  margin:23px 0 0;
+  color:rgba(255,255,255,.58);
+  font-size:10px;
+  line-height:1.9
+}
+.footer-contact a {
+  color:#e0d8c7
+}
+.disclaimer {
+  padding:12px 5%;
+  background:#0b2018;
+  color:rgba(255,255,255,.35);
+  text-align:center;
+  font-size:8px;
+  letter-spacing:.08em
+}
+
+@media(max-width:760px) {
+  header {
+  height:88px;
+  padding:10px 5%
+}
+.brand {
+  width:76px;
+  height:76px
+}
+.hero {
+  min-height:100vh;
+  min-height:100svh;
+  padding:104px 7% 52px;
+  background-position:57% center
+}
+.hero-inner {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:24px
+}
+.hero-crest-wrap {
+  justify-content:flex-start
+}
+.hero-crest {
+  width:112px
+}
+h1 {
+  font-size:clamp(48px,13vw,68px);
+  margin:18px 0 13px
+}
+.hero-copy {
+  font-size:12px
+}
+.scorecard-section {
+  padding:38px 5%
+}
+.scorecard-heading {
+  display:block
+}
+.scorecard-heading p {
+  margin-bottom:0
+}
+.footer-links {
+  gap:17px
+}
+.location-strip {
+  font-size:8px;
+  line-height:1.8
+}
+
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {
+  scroll-behavior:auto
+}
+
+}
+
+
+/* Hero identity */
+.hero h1  {
+  
+  max-width: 13ch;
+  
+  margin: 0 0 0.12em;
+  
+  color: #fff;
+  
+  font-family: var(--serif);
+  
+  font-size: clamp(2.8rem, 5.5vw, 5.2rem);
+  
+  font-weight: 500;
+  
+  line-height: 0.98;
+  
+  text-wrap: balance;
+  
+
+}
+
+.hero-tagline  {
+  
+  margin: 0 0 1.4rem;
+  
+  color: #d1b77d;
+  
+  font-family: var(--serif);
+  
+  font-size: clamp(1.45rem, 2.4vw, 2.15rem);
+  
+  line-height: 1.15;
+  
+
+}
+
+@media (max-width: 640px)  {
+  
+  .hero h1  {
+   max-width: 11ch;
+   
+}
+
+
+}
+  
+/* Tee colors on the scorecard */
+.scorecard-matrix .tee-blue th { color: #24549a; font-weight: 700; }
+.scorecard-matrix .tee-white th { color: #737b80; font-weight: 700; }
+.scorecard-matrix .tee-yellow th { color: #a77c08; font-weight: 700; }
+.scorecard-matrix .tee-green th { color: #39764b; font-weight: 700; }
+.scorecard-matrix .tee-red th { color: #a64e65; font-weight: 700; }
+
+
+/* Borderless, smoked-acrylic navigation tabs; the club identity stays unboxed. */
+/* Transparent navigation rail; acrylic is applied only to each label. */
+.site-nav {
+  background:transparent;
+  border:0;
+  box-shadow:none;
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+}
+.site-nav a {
+  position:relative;
+  padding:9px 14px;
+  border:0;
+  border-radius:3px;
+  color:#f8f5ec;
+  background:rgba(245,242,233,.16);
+  -webkit-backdrop-filter:blur(16px) saturate(150%);
+  backdrop-filter:blur(16px) saturate(150%);
+  box-shadow:0 4px 16px rgba(0,0,0,.10), inset 0 1px 0 rgba(255,255,255,.18);
+}
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color:#fff;
+  background:rgba(245,242,233,.25);
+}
+.site-nav .nav-search {
+  color:#f8f5ec;
+  background:transparent;
+  box-shadow:none;
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+}
+.hero-copy-column { max-width:610px; }
+.hero-heading-panel {
+  display:contents;
+  padding:0;
+  margin:0;
+  background:transparent;
+  border:0;
+  box-shadow:none;
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+}
+.hero-heading-panel h1 { margin:0 0 .12em; }
+.hero-heading-panel .hero-tagline { margin:0 0 1.4rem; }
+.hero-crest { width:clamp(178px,20vw,285px); }
+@media(max-width:760px) {
+  .site-nav a { padding:8px 10px; }
+  .hero-heading-panel { display:contents; }
+  .hero-crest { width:108px; }
+}
+
+
+
+/* Gentle entrance motion for the hero identity */
+@keyframes hero-rise-in {
+  from { opacity:0; transform:translate3d(-18px, 12px, 0); }
+  to { opacity:1; transform:translate3d(0, 0, 0); }
+}
+@keyframes crest-drift-in {
+  from { opacity:0; transform:translate3d(20px, 8px, 0); }
+  to { opacity:1; transform:translate3d(0, 0, 0); }
+}
+.hero-copy-column { animation:hero-rise-in 1700ms cubic-bezier(.2,.7,.2,1) both; }
+.hero-crest-wrap { animation:crest-drift-in 1900ms cubic-bezier(.2,.7,.2,1) 240ms both; }
+@media(prefers-reduced-motion:reduce) {
+  .hero-copy-column, .hero-crest-wrap { animation:none; }
+}
+
+
+
+/* Final navigation tuning: lighter acrylic, larger search, slower hero entrance. */
+.site-nav a:not(.nav-search) {
+  background: rgba(245,242,233,.09) !important;
+  -webkit-backdrop-filter: blur(8px) saturate(125%) !important;
+  backdrop-filter: blur(8px) saturate(125%) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,.045), inset 0 1px 0 rgba(255,255,255,.10) !important;
+}
+.site-nav a:not(.nav-search):hover,
+.site-nav a:not(.nav-search)[aria-current="page"] {
+  background: rgba(245,242,233,.15) !important;
+}
+.site-nav .nav-search {
+  font-size: 36px !important;
+  line-height: 1 !important;
+  padding: 3px 10px !important;
+  color: #f8f5ec !important;
+}
+@media(max-width:760px) {
+  .site-nav .nav-search { font-size: 32px !important; }
+}
+
+
+
+/* Primary calls to action: prominent, with sizing reduced 25% from the prior version. */
+.hero-actions .button {
+  display: inline-flex !important; align-items: center !important; justify-content: center !important;
+  min-height: 48px !important; padding: 15px 22.5px !important;
+  font-size: 13px !important; line-height: 1.2 !important; letter-spacing: .10em !important;
+  border-bottom-width: 3px !important;
+}
+.hero-actions .score-link {
+  display: inline-flex !important; align-items: center !important;
+  min-height: 48px !important; padding: 13.5px 6px !important;
+  font-size: 12px !important; line-height: 1.2 !important; letter-spacing: .09em !important;
+  border-bottom-width: 2px !important;
+}
+@media (max-width: 760px) {
+  .hero-actions .button { min-height: 42px !important; padding: 13px 16.5px !important; font-size: 11px !important; }
+  .hero-actions .score-link { min-height: 42px !important; padding: 12px 3px !important; font-size: 10px !important; }
+}
+
+</style>
+</head>
+<body>
+<nav class="site-nav" aria-label="Main navigation">
+  <a href="index.html">Course Preview</a>
+  <a href="club.html" aria-current="page">The Club</a>
+  <a href="https://fieldsferrygolf.com/rates/">Rates</a>
+  <a href="https://fieldsferrygolf.com/membership/">Membership</a>
+  <a href="https://fieldsferrygolf.com/course-news/">Course News</a>
+  <a href="https://fieldsferrygolf.com/contact-us/">Contact Us</a>
+  <a href="https://fieldsferrygolf.com/calendar-events/">Calendar</a>
+  <a class="nav-search" href="https://fieldsferrygolf.com/" aria-label="Search the official website" target="_blank" rel="noopener">⌕</a>
+</nav>
+<main id="top">
+<section class="hero" id="club">
+<div class="hero-inner">
+<div class="hero-copy-column">
+<div class="hero-heading-panel">
+<h1>
+       Fields Ferry Golf Club
+      </h1>
+<p class="hero-tagline">
+       North Georgia’s Hidden Gem
+      </p>
+</div>
+<p class="hero-copy">
+       Come for the manicured conditions, stay for the best trio of finishing holes around. Located just a few miles east of I-75 in Calhoun, Georgia, this 1992 Arthur Davis design pairs thoughtful course architecture with the natural beauty of North Georgia.
+      </p>
+<div class="hero-actions">
+<a class="button" href="https://player.eagleclubsystems.online/" rel="noopener" target="_blank">
+        Book a Tee Time ↗
+       </a>
+<a class="score-link" href="#scorecard">
+        View the Scorecard ↓
+       </a>
+</div>
+</div>
+<div class="hero-crest-wrap">
+<img alt="Fields Ferry Golf Club crest" class="hero-crest" src="fields-ferry-logo-white.png"/>
+</div>
+</div>
+</section>
+<div class="location-strip">
+    581 Fields Ferry Drive NE
+    <span>
+     ·
+    </span>
+    Calhoun, Georgia 30701
+    <span>
+     ·
+    </span>
+    Public 18-hole course
+   </div>
+<section class="scorecard-section" id="scorecard">
+<div class="scorecard-inner">
+<div class="scorecard-heading">
+<div>
+<div class="kicker">
+        Plan your round
+       </div>
+<h2>
+        Course Scorecard
+       </h2>
+</div>
+<p>
+       Hole-by-hole yardages for each tee. Swipe horizontally on a phone to see every tee option.
+      </p>
+</div>
+<div aria-label="Scrollable Fields Ferry Golf Club scorecard" class="scorecard-shell" role="region" tabindex="0">
+<table class="scorecard-table scorecard-matrix"><thead><tr><th scope="col">Tee</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th><th scope="col">9</th><th scope="col">OUT</th><th scope="col">10</th><th scope="col">11</th><th scope="col">12</th><th scope="col">13</th><th scope="col">14</th><th scope="col">15</th><th scope="col">16</th><th scope="col">17</th><th scope="col">18</th><th scope="col">IN</th><th scope="col">TOTAL</th></tr></thead><tbody><tr class="par-row"><th scope="row">Par</th><td>4</td><td>5</td><td>3</td><td>4</td><td>3</td><td>4</td><td>4</td><td>4</td><td>5</td><td>36</td><td>4</td><td>4</td><td>3</td><td>4</td><td>4</td><td>4</td><td>5</td><td>3</td><td>5</td><td>36</td><td>72</td></tr><tr class="tee-row tee-blue"><th scope="row">Blue</th><td>418</td><td>523</td><td>160</td><td>415</td><td>196</td><td>439</td><td>372</td><td>457</td><td>491</td><td><strong>3,471</strong></td><td>342</td><td>359</td><td>198</td><td>350</td><td>387</td><td>323</td><td>483</td><td>138</td><td>535</td><td><strong>3,115</strong></td><td><strong style="color:#24549a">6,586</strong></td></tr><tr class="tee-row tee-white"><th scope="row">White</th><td>414</td><td>479</td><td>148</td><td>398</td><td>181</td><td>412</td><td>350</td><td>430</td><td>478</td><td><strong>3,290</strong></td><td>321</td><td>335</td><td>170</td><td>328</td><td>367</td><td>288</td><td>464</td><td>129</td><td>500</td><td><strong>2,902</strong></td><td><strong style="color:#737b80">6,192</strong></td></tr><tr class="tee-row tee-yellow"><th scope="row">Yellow</th><td>387</td><td>445</td><td>144</td><td>368</td><td>163</td><td>377</td><td>329</td><td>402</td><td>430</td><td><strong>3,045</strong></td><td>299</td><td>316</td><td>161</td><td>306</td><td>351</td><td>277</td><td>434</td><td>110</td><td>446</td><td><strong>2,700</strong></td><td><strong style="color:#a77c08">5,745</strong></td></tr><tr class="tee-row tee-green"><th scope="row">Green</th><td>359</td><td>410</td><td>144</td><td>368</td><td>148</td><td>329</td><td>294</td><td>372</td><td>360</td><td><strong>2,784</strong></td><td>299</td><td>298</td><td>147</td><td>306</td><td>335</td><td>277</td><td>414</td><td>110</td><td>365</td><td><strong>2,551</strong></td><td><strong style="color:#39764b">5,335</strong></td></tr><tr class="tee-row tee-red"><th scope="row">Red</th><td>359</td><td>410</td><td>139</td><td>366</td><td>148</td><td>329</td><td>294</td><td>372</td><td>360</td><td><strong>2,777</strong></td><td>278</td><td>298</td><td>147</td><td>273</td><td>335</td><td>248</td><td>414</td><td>93</td><td>365</td><td><strong>2,451</strong></td><td><strong style="color:#a64e65">5,228</strong></td></tr></tbody></table>
+</div>
+<div class="scorecard-note">
+<span>
+       Yardages and handicap indexes are reproduced from published course listings; confirm current tee details with the pro shop.
+      </span>
+<a href="https://maps.golf/courses/fields-ferry-golf-club" rel="noopener" target="_blank">
+       Scorecard Reference ↗
+      </a>
+</div>
+</div>
+</section>
+</main>
+<footer id="contact">
+<div class="footer-title">
+    Fields Ferry Golf Club
+   </div>
+<div class="footer-links">
+<a href="#club">
+     The Club
+    </a>
+<a href="#scorecard">
+     Scorecard
+    </a>
+<a href="https://player.eagleclubsystems.online/" rel="noopener" target="_blank">
+     Book a Tee Time ↗
+    </a>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=581+Fields+Ferry+Dr+NE+Calhoun+GA+30701" rel="noopener" target="_blank">
+     Directions ↗
+    </a>
+<a href="https://fieldsferrygolf.com/" rel="noopener" target="_blank">
+     Official Website ↗
+    </a>
+</div>
+<div class="footer-contact">
+    581 Fields Ferry Dr NE, Calhoun, GA 30701
+    <br/>
+<a href="tel:+17066259001">
+     (706) 625-9001
+    </a>
+    ·
+    <a href="mailto:proshop@fieldsferrygolf.com">
+     proshop@fieldsferrygolf.com
+    </a>
+</div>
+</footer>
+<div class="disclaimer">
+   Unofficial redesign concept · Not affiliated with or a replacement for the official Fields Ferry Golf Club website.
+  </div>
+<script>
+   // Keep the hero photograph as a normal image file beside index.html.
+    document.documentElement.style.setProperty(
+      "--hero-photo",
+      'url("20220926_162055.jpg")'
+    );
+  </script>
+</body>
+</html>
