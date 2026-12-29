@@ -61,9 +61,9 @@ main{height:calc(100svh - 58px);min-height:0}
  .flyover-main-full{height:auto;padding:12px 14px 30px}
  .hole-explorer{height:auto;display:block}
  .explorer-head{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:12px}
- .preview-overview{height:auto;grid-template-columns:1fr;gap:12px}
- .preview-video{height:auto;aspect-ratio:16/9}
- .hole-overview{height:clamp(280px,65vw,380px)}
+ .preview-overview{height:auto;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:8px;align-items:stretch}
+ .preview-video{height:auto;aspect-ratio:16/9;align-self:start}
+ .hole-overview{height:auto;min-height:0;aspect-ratio:1/1;padding:6px}
  .scorecard-wrap{margin-top:16px;overflow-x:auto}
  .course-scorecard{min-width:850px}
 }
